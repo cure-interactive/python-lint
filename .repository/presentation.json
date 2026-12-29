@@ -1,0 +1,5 @@
+{
+  "version": "1.0.0",
+  "description": "Small Python lint helper for detecting quote conflicts inside f-string expressions.",
+  "icon": "icon.png"
+}
